@@ -1,4 +1,3 @@
-================================================================================
 Sonic Origins Plus - Master System Collection (256x192 SMS Mode)
 HedgeModManager Mod (HiteModLoader / Steam v2.0.2 x64)
 ================================================================================
